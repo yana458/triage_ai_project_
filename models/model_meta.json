@@ -1,0 +1,10 @@
+{
+  "trained_at": "2026-02-03T02:26:49.994174+00:00",
+  "n_samples": 120,
+  "classes": [
+    "EMERGENCY",
+    "LOW",
+    "URGENT",
+    "VERY_URGENT"
+  ]
+}
